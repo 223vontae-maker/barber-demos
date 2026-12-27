@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Primo Cutz | Barbershop in Atlanta, GA (Demo)</title>
+<meta name="description" content="Primo Cutz, an Atlanta barbershop established in 2018, offering cuts for men and women.">
+<style>
+  :root{
+    --ink:#14110f; --ink2:#1d1916; --cream:#f6f1e8; --muted:#cfc6b8;
+    --gold:#c9a24d; --gold2:#e3c27a; --line:rgba(201,162,77,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Helvetica Neue",Arial,sans-serif;background:var(--ink);color:var(--cream);line-height:1.55;-webkit-text-size-adjust:100%}
+  a{color:inherit}
+  .demo-banner{background:var(--gold);color:#1a1408;text-align:center;font-size:.8rem;font-weight:700;letter-spacing:.04em;padding:.45rem .75rem;text-transform:uppercase}
+  header{position:sticky;top:0;z-index:10;background:rgba(20,17,15,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  .nav{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.1rem}
+  .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;letter-spacing:.02em;white-space:nowrap}
+  .pole{width:12px;height:30px;border-radius:6px;border:1px solid var(--gold);background:repeating-linear-gradient(135deg,#b3262e 0 6px,#f6f1e8 6px 12px,#1f3f8f 12px 18px,#f6f1e8 18px 24px);flex:none}
+  .brand span{color:var(--gold2)}
+  nav ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0;align-items:center}
+  nav a{text-decoration:none;font-size:.95rem;color:var(--muted)}
+  nav a:hover{color:var(--cream)}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;padding:.8rem 1.4rem;border:2px solid var(--gold);transition:background .15s,color .15s}
+  .btn-primary{background:var(--gold);color:#1a1408}
+  .btn-primary:hover{background:var(--gold2)}
+  .btn-ghost{color:var(--cream)}
+  .btn-ghost:hover{background:rgba(201,162,77,.15)}
+  .nav .btn{padding:.5rem 1rem;font-size:.9rem}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero::before{content:"";position:absolute;inset:0;background:
+     radial-gradient(ellipse at 80% 20%,rgba(201,162,77,.22),transparent 55%),
+     repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px)}
+  .hero-inner{position:relative;max-width:1080px;margin:0 auto;padding:4.2rem 1.1rem 4.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center}
+  .eyebrow{color:var(--gold2);text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;font-weight:700;margin:0 0 .8rem}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.8rem,8vw,5rem);line-height:1.02;margin:0 0 1rem}
+  h1 em{font-style:italic;color:var(--gold2)}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:34rem;margin:0 0 1.8rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+  .badge-card{border:1px solid var(--line);border-radius:18px;padding:2rem 1.6rem;background:linear-gradient(160deg,var(--ink2),#120f0d);text-align:center}
+  .badge-card .big{font-family:Georgia,"Times New Roman",serif;font-size:3.4rem;color:var(--gold2);line-height:1}
+  .badge-card .lbl{text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;color:var(--muted);margin-top:.4rem}
+  .badge-card hr{border:0;border-top:1px solid var(--line);margin:1.3rem 0}
+  .badge-card p{margin:0;color:var(--muted);font-size:.98rem}
+  section{max-width:1080px;margin:0 auto;padding:3.6rem 1.1rem}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(1.9rem,4.5vw,2.6rem);margin:0 0 .6rem}
+  .section-kicker{color:var(--gold2);text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:700;margin:0 0 .5rem}
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+  blockquote{margin:0;border-left:3px solid var(--gold);padding:.4rem 0 .4rem 1.2rem;font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;font-style:italic;color:var(--cream)}
+  blockquote footer{font-family:"Helvetica Neue",Arial,sans-serif;font-style:normal;font-size:.85rem;color:var(--muted);margin-top:.7rem}
+  .about-copy p{color:var(--muted);font-size:1.12rem;margin:.2rem 0 1rem}
+  .about-copy p:first-child{color:var(--cream);font-family:Georgia,"Times New Roman",serif;font-size:1.45rem;line-height:1.35}
+  .about-facts{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--ink2)}
+  .about-facts li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 1.3rem;border-bottom:1px solid var(--line)}
+  .about-facts li:last-child{border-bottom:0}
+  .fact-label{color:var(--muted);text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:700}
+  .fact-value{font-family:Georgia,"Times New Roman",serif;font-size:1.15rem;color:var(--gold2);text-align:right}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+  .card{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.3rem}
+  .card .icon{width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold2);font-size:1.2rem;margin-bottom:.9rem}
+  .card h3{margin:0 0 .4rem;font-size:1.15rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+  .note{margin-top:1.2rem;color:var(--muted);font-size:.9rem}
+  .connect{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none}
+  .connect-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .connect p{color:var(--muted)}
+  .link-list{display:grid;gap:.8rem}
+  .link-item{display:flex;justify-content:space-between;align-items:center;gap:1rem;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;text-decoration:none;background:var(--ink)}
+  .link-item:hover{border-color:var(--gold)}
+  .link-item strong{display:block}
+  .link-item small{color:var(--muted)}
+  .link-item .arrow{color:var(--gold2);font-size:1.3rem}
+  footer.site{max-width:1080px;margin:0 auto;padding:2rem 1.1rem 6rem;color:var(--muted);font-size:.88rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+  .mobile-bar{display:none}
+  @media (max-width:820px){
+    .hero-inner,.about-grid,.connect-inner{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+    nav ul li:not(.nav-cta){display:none}
+    .hero-inner{padding:3rem 1.1rem 3.2rem}
+    .badge-card{max-width:420px}
+  }
+  @media (max-width:600px){
+    .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:.6rem;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(20,17,15,.97);border-top:1px solid var(--line)}
+    .mobile-bar .btn{flex:1;text-align:center;padding:.75rem .6rem;font-size:.95rem}
+    body{padding-bottom:0}
+    .nav .btn{display:none}
+  }
+  @media (max-width:380px){
+    .demo-banner{font-size:.72rem}
+    .hero-inner{padding-top:2.2rem}
+    .badge-card{padding:1.1rem 1.2rem;margin-bottom:1rem}
+    .badge-card hr{margin:.8rem 0}
+    .hero-inner{padding-bottom:2rem}
+  }
+  @media (max-width:360px){
+    .brand{font-size:1.2rem}
+  }
+</style>
+</head>
+<body>
+<div class="demo-banner">Demo preview &middot; Not the official site</div>
+<header>
+  <div class="nav">
+    <a class="brand" href="#top"><span class="pole" aria-hidden="true"></span>Primo <span>Cutz</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#connect">Connect</a></li>
+        <li class="nav-cta"><a class="btn btn-primary" href="https://primocutz81.square.site/" target="_blank" rel="noopener">Book</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow">Barbershop &middot; Atlanta, GA</p>
+        <h1>Primo <em>Cutz</em></h1>
+        <p class="lead">Cuts for men and women in Atlanta. Established 2018.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://primocutz81.square.site/" target="_blank" rel="noopener">Book an appointment</a>
+          <a class="btn btn-ghost" href="https://www.facebook.com/p/Primo-Cutz-100063992527756/" target="_blank" rel="noopener">Message on Facebook</a>
+        </div>
+      </div>
+      <aside class="badge-card" aria-label="Established 2018">
+        <div class="big">2018</div>
+        <div class="lbl">Established</div>
+        <hr>
+        <p>&ldquo;Every move is your next move to your great move.&rdquo;</p>
+      </aside>
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <p class="section-kicker">About</p>
+    <h2>About Primo Cutz</h2>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>Primo Cutz is a barbershop in Atlanta, Georgia, established in 2018, with a licensed barber.</p>
+        <p>The shop offers cuts for men and women, along with facials and products.</p>
+      </div>
+      <ul class="about-facts">
+        <li><span class="fact-label">Established</span><span class="fact-value">2018</span></li>
+        <li><span class="fact-label">Haircuts</span><span class="fact-value">Men and women</span></li>
+        <li><span class="fact-label">Also offering</span><span class="fact-value">Facials and products</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services">
+    <p class="section-kicker">Services</p>
+    <h2>What the shop offers</h2>
+    <div class="cards">
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Cuts for men</h3><p>Haircuts for men.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Cuts for women</h3><p>Haircuts for women.</p></div>
+      <div class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.5 3.5 4 5.5 7 6-3 .5-5.5 2.5-7 6-1.5-3.5-4-5.5-7-6 3-.5 5.5-2.5 7-6z"/><path d="M18.5 16.5c.4 1 1.1 1.6 2 1.8-.9.2-1.6.8-2 1.8-.4-1-1.1-1.6-2-1.8.9-.2 1.6-.8 2-1.8z"/></svg></div><h3>Facials and products</h3></div>
+    </div>
+    <p class="note">More services are on the way. Ask about the full service list when you <a href="https://primocutz81.square.site/" target="_blank" rel="noopener">book</a>.</p>
+  </section>
+
+  <section class="connect" id="connect">
+    <div class="connect-inner">
+      <div>
+        <p class="section-kicker">Connect</p>
+        <h2>Book or get in touch</h2>
+        <p>Book an appointment on the shop&rsquo;s Square booking page, or send a message on the official Primo Cutz Facebook page.</p>
+      </div>
+      <div class="link-list">
+        <a class="link-item" href="https://primocutz81.square.site/" target="_blank" rel="noopener"><span><strong>Book an appointment</strong><small>Square booking page</small></span><span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="link-item" href="https://www.facebook.com/p/Primo-Cutz-100063992527756/" target="_blank" rel="noopener"><span><strong>Primo Cutz on Facebook</strong><small>Official Facebook page</small></span><span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <span>Primo Cutz &middot; Atlanta, GA</span>
+  <span>Demo preview prepared for review. Details to be confirmed with the owner before launch.</span>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="https://primocutz81.square.site/" target="_blank" rel="noopener">Book</a>
+  <a class="btn btn-ghost" href="https://www.facebook.com/p/Primo-Cutz-100063992527756/" target="_blank" rel="noopener">Facebook</a>
+</div>
+</body>
+</html>
